@@ -11,6 +11,7 @@
 ![gitadd](https://github.com/littlelittleboy1/person-note/blob/master/gitadd.jpg)<br/>
 `$ git add readme.txt`<br/>
 第二步，用命令git commit告诉Git，把文件提交到仓库：<br/>
+![gitcommit](https://github.com/littlelittleboy1/person-note/blob/master/gitcommit.jpg)<br/>
 `$ git commit -m "wrote a readme file"`<br/>
 `[master (root-commit) cb926e7] wrote a readme file`<br/>
  `1 file changed, 2 insertions(+)`<br/>
