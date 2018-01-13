@@ -2,6 +2,7 @@
 个人git笔记
 ## Git基本命令行
 1. 通过git init命令把这当前目录变成Git可以管理的仓库：<br/>
+![捕获](images/捕获.JPG)
 `$ git init`<br/>
 `Initialized empty Git repository in G:/git k/.git/`<br/>
 如果你没有看到.git目录，那是因为这个目录默认是隐藏的，用ls -ah命令就可以看见。
