@@ -1,1 +1,0 @@
-[git](https://github.com/littlelittleboy1/person-note/wiki/git#git%E4%B# # D%BF%E7%94%A8%E6%96%B9%E6%B3%95)
